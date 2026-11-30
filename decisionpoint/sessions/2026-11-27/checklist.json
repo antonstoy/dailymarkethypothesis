@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "instrument": "SPX",
+  "baseline_date": "2026-11-27",
+  "target_session": "2026-11-30",
+  "evaluation_basis": "session_close",
+  "notes": [
+    "Generated Nov 30 before cash open from completed Friday close. Research monitoring thresholds."
+  ],
+  "items": [
+    {
+      "id": "hold_rebound_high",
+      "metric": "spx.close",
+      "operator": "gte",
+      "threshold": 7295.6,
+      "purpose": "Hold Nov 23 rebound high",
+      "baseline": 7297.49,
+      "status": "pending"
+    },
+    {
+      "id": "reclaim_200ema",
+      "metric": "spx.close",
+      "operator": "gte",
+      "threshold": 7354.92,
+      "purpose": "Reclaim Friday 200 EMA",
+      "baseline": 7297.49,
+      "status": "pending"
+    },
+    {
+      "id": "hold_friday_low",
+      "metric": "spx.close",
+      "operator": "gte",
+      "threshold": 7211.46,
+      "purpose": "Hold Friday low",
+      "baseline": 7297.49,
+      "status": "pending"
+    },
+    {
+      "id": "sto_b",
+      "metric": "sto.breadth",
+      "operator": "gt",
+      "threshold": 0,
+      "purpose": "Maintain positive STO breadth",
+      "baseline": 126.82,
+      "status": "pending"
+    },
+    {
+      "id": "sto_v",
+      "metric": "sto.volume",
+      "operator": "gt",
+      "threshold": 0,
+      "purpose": "Volume oscillator crosses zero",
+      "baseline": -3.12,
+      "status": "pending"
+    },
+    {
+      "id": "mcclellan",
+      "metric": "mcclellan.oscillator",
+      "operator": "gt",
+      "threshold": 0,
+      "purpose": "Maintain positive breadth momentum",
+      "baseline": 36.51,
+      "status": "pending"
+    },
+    {
+      "id": "above20",
+      "metric": "breadth.above20",
+      "operator": "gte",
+      "threshold": 50,
+      "purpose": "Maintain majority above 20 EMA",
+      "baseline": 65.4,
+      "status": "pending"
+    },
+    {
+      "id": "above50",
+      "metric": "breadth.above50",
+      "operator": "gte",
+      "threshold": 50,
+      "purpose": "Maintain majority above 50 EMA",
+      "baseline": 63.2,
+      "status": "pending"
+    },
+    {
+      "id": "rising_pmo",
+      "metric": "breadth.pmo_rising",
+      "operator": "gte",
+      "threshold": 50,
+      "purpose": "Maintain majority rising PMOs",
+      "baseline": 70,
+      "status": "pending"
+    },
+    {
+      "id": "new_lows",
+      "metric": "breadth.new_lows",
+      "operator": "lte",
+      "threshold": 3,
+      "purpose": "Keep new lows subdued",
+      "baseline": 0,
+      "status": "pending"
+    },
+    {
+      "id": "itbm",
+      "metric": "itbm",
+      "operator": "gte",
+      "threshold": -9.94,
+      "purpose": "Intermediate breadth stabilizes",
+      "baseline": -9.94,
+      "status": "pending"
+    },
+    {
+      "id": "itvm",
+      "metric": "itvm",
+      "operator": "gte",
+      "threshold": -115.76,
+      "purpose": "Intermediate volume stabilizes",
+      "baseline": -115.76,
+      "status": "pending"
+    },
+    {
+      "id": "pmo_buy",
+      "metric": "breadth.pmo_buy",
+      "operator": "gte",
+      "threshold": 35,
+      "purpose": "Maintain PMO buy participation",
+      "baseline": 35,
+      "status": "pending"
+    },
+    {
+      "id": "summation",
+      "metric": "mcclellan.summation",
+      "operator": "gte",
+      "threshold": 45.34,
+      "purpose": "Summation continues repair",
+      "baseline": 45.34,
+      "status": "pending"
+    },
+    {
+      "id": "daily_pmo",
+      "metric": "pmo.daily",
+      "operator": "gte",
+      "threshold": -1.61,
+      "purpose": "Daily momentum stabilizes",
+      "baseline": -1.61,
+      "status": "pending"
+    }
+  ]
+}

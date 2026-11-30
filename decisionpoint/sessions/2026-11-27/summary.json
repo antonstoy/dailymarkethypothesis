@@ -1,0 +1,336 @@
+{
+  "schema_version": "1.0",
+  "instrument": "SPX",
+  "session_date": "2026-11-27",
+  "comparison_date": "2026-11-25",
+  "source": "https://stockcharts.com/freecharts/dpgallery.html",
+  "extraction_method": "human_reviewed",
+  "readings": [
+    {
+      "metric": "spx.close",
+      "value": 7297.49,
+      "previous": 7182.78,
+      "change": 114.71,
+      "unit": "points",
+      "chart": 1,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "spx.low",
+      "value": 7211.46,
+      "previous": 6970.11,
+      "change": 241.35,
+      "unit": "points",
+      "chart": 1,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "spx.high",
+      "value": 7304.1,
+      "previous": 7199.31,
+      "change": 104.79,
+      "unit": "points",
+      "chart": 1,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "spx.ema5",
+      "value": 7230.97,
+      "previous": 7197.72,
+      "change": 33.25,
+      "unit": "points",
+      "chart": 1,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "spx.ema20",
+      "value": 7375.79,
+      "previous": 7384.04,
+      "change": -8.25,
+      "unit": "points",
+      "chart": 1,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "spx.ema50",
+      "value": 7511.91,
+      "previous": 7520.66,
+      "change": -8.75,
+      "unit": "points",
+      "chart": 1,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "spx.ema200",
+      "value": 7354.92,
+      "previous": 7355.5,
+      "change": -0.58,
+      "unit": "points",
+      "chart": 1,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "pmo.daily",
+      "value": -1.61,
+      "previous": -1.66,
+      "change": 0.05,
+      "unit": "oscillator",
+      "chart": 1,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "pmo.daily_signal",
+      "value": -1.24,
+      "previous": -1.16,
+      "change": -0.08,
+      "unit": "oscillator",
+      "chart": 1,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "pmo.weekly",
+      "value": 1.84,
+      "previous": 1.74,
+      "change": 0.1,
+      "unit": "oscillator",
+      "chart": 2,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "pmo.monthly",
+      "value": 13.16,
+      "previous": 13.07,
+      "change": 0.09,
+      "unit": "oscillator",
+      "chart": 3,
+      "as_of": "2026-11-27",
+      "period_status": "provisional"
+    },
+    {
+      "metric": "sto.breadth",
+      "value": 126.82,
+      "previous": -81.82,
+      "change": 208.64,
+      "unit": "oscillator",
+      "chart": 4,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "sto.volume",
+      "value": -3.12,
+      "previous": -202.93,
+      "change": 199.81,
+      "unit": "oscillator",
+      "chart": 4,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "itbm",
+      "value": -9.94,
+      "previous": -23.31,
+      "change": 13.37,
+      "unit": "oscillator",
+      "chart": 5,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "itvm",
+      "value": -115.76,
+      "previous": -127.62,
+      "change": 11.86,
+      "unit": "oscillator",
+      "chart": 5,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "breadth.above20",
+      "value": 65.4,
+      "previous": 55,
+      "change": 10.4,
+      "unit": "percent",
+      "chart": 6,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "breadth.above50",
+      "value": 63.2,
+      "previous": 56.4,
+      "change": 6.8,
+      "unit": "percent",
+      "chart": 6,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "breadth.above200",
+      "value": 64.4,
+      "previous": 60,
+      "change": 4.4,
+      "unit": "percent",
+      "chart": 6,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "breadth.pmo_rising",
+      "value": 70,
+      "previous": 54,
+      "change": 16,
+      "unit": "percent",
+      "chart": 7,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "breadth.pmo_buy",
+      "value": 35,
+      "previous": 27,
+      "change": 8,
+      "unit": "percent",
+      "chart": 7,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "breadth.pmo_positive",
+      "value": 61,
+      "previous": 60,
+      "change": 1,
+      "unit": "percent",
+      "chart": 7,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "breadth.net_advances",
+      "value": 315,
+      "previous": 245,
+      "change": 70,
+      "unit": "count",
+      "chart": 8,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "breadth.net_advancing_volume",
+      "value": 1397.16,
+      "previous": 283.95,
+      "change": 1113.21,
+      "unit": "chart_units",
+      "chart": 8,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "breadth.new_highs",
+      "value": 11,
+      "previous": null,
+      "change": null,
+      "unit": "count",
+      "chart": 9,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "breadth.new_lows",
+      "value": 0,
+      "previous": null,
+      "change": null,
+      "unit": "count",
+      "chart": 9,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "mcclellan.oscillator",
+      "value": 36.51,
+      "previous": 5.84,
+      "change": 30.67,
+      "unit": "oscillator",
+      "chart": 10,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "mcclellan.summation",
+      "value": 45.34,
+      "previous": 8.83,
+      "change": 36.51,
+      "unit": "oscillator",
+      "chart": 10,
+      "as_of": "2026-11-27",
+      "period_status": "final"
+    },
+    {
+      "metric": "sentiment.aaii_bulls",
+      "value": 37.1,
+      "previous": 33.3,
+      "change": 3.8,
+      "unit": "percent",
+      "chart": 11,
+      "as_of": "2026-11-27",
+      "period_status": "lagged"
+    },
+    {
+      "metric": "sentiment.aaii_bears",
+      "value": 45.4,
+      "previous": 42.2,
+      "change": 3.2,
+      "unit": "percent",
+      "chart": 11,
+      "as_of": "2026-11-27",
+      "period_status": "lagged"
+    }
+  ],
+  "regime": "Broad rebound with early intermediate momentum repair",
+  "interpretation": "SPX rose 1.60% to 7297.49, reclaiming Nov 23 high but below 200 EMA. STO-B positive, STO-V nearly zero, McClellan positive and rising, 70% of PMOs rising. ITBM and ITVM improved but remain negative; trend repair incomplete.",
+  "limitations": [
+    "Friday readings retrieved Nov 30 before cash open; chart headers and daily indicator panels dated Nov 27. Weekly bar final, monthly provisional. AAII survey date unknown; snapshot date used. Rydex ratio omitted because updated panel does not print observation date. Wednesday highs/lows unavailable, so previous values null. Friday checklist not issued prospectively; no retrospective scoring."
+  ],
+  "hypotheses": [
+    {
+      "id": "rebound",
+      "description": "Broad oversold recovery",
+      "status": "supported",
+      "evidence": [
+        "sto.breadth",
+        "breadth.pmo_rising",
+        "mcclellan.oscillator"
+      ]
+    },
+    {
+      "id": "continuation",
+      "description": "Immediate downside continuation",
+      "status": "weakened",
+      "evidence": [
+        "spx.close",
+        "breadth.net_advances"
+      ]
+    },
+    {
+      "id": "bottom",
+      "description": "Durable trend repair",
+      "status": "unconfirmed",
+      "evidence": [
+        "spx.ema200",
+        "pmo.daily",
+        "itvm"
+      ]
+    }
+  ]
+}
