@@ -1,0 +1,629 @@
+{
+  "schema_version": "1.0",
+  "revision": "2026-12-07: pre-FOMC technology weakness, fragile BTC rebound and oil risk; conditional monitoring",
+  "date": "2026-12-07",
+  "instrument": "ES",
+  "timezone": "America/New_York",
+  "settings": {
+    "freshness_policy": "source_time_v2",
+    "rolling_tolerance_seconds": 150,
+    "max_age_seconds": 900,
+    "require_source_timestamps": true,
+    "max_persistence_gap_seconds": 900,
+    "persistence_time_basis": "source"
+  },
+  "hypotheses": [
+    {
+      "id": "S01",
+      "title": "Technology-led weakness",
+      "direction": "BEARISH",
+      "priority": 1,
+      "description": "Technology-led weakness; observable market alignment only, not evidence of external causation.",
+      "window": {
+        "starts_at": "09:30:00",
+        "ends_at": "16:00:00"
+      },
+      "support": [
+        {
+          "metric": "es.return_30m_pct",
+          "operator": "lt",
+          "threshold": -0.15,
+          "weight": 1
+        },
+        {
+          "metric": "nq.return_30m_pct",
+          "operator": "lt",
+          "threshold": -0.35,
+          "weight": 1
+        },
+        {
+          "metric": "relative.es_minus_nq_30m_pct",
+          "operator": "gt",
+          "threshold": 0.15,
+          "weight": 1
+        }
+      ],
+      "contradictions": [
+        {
+          "metric": "nq.return_15m_pct",
+          "operator": "gt",
+          "threshold": 0.2,
+          "weight": 1
+        }
+      ],
+      "optional_evidence": [
+        {
+          "metric": "btc.return_15m_pct",
+          "operator": "lt",
+          "threshold": -0.3,
+          "weight": 1
+        }
+      ],
+      "required_confirmation": [
+        {
+          "metric": "es.return_15m_pct",
+          "operator": "lt",
+          "threshold": 0,
+          "weight": 1
+        },
+        {
+          "metric": "nq.return_15m_pct",
+          "operator": "lt",
+          "threshold": 0,
+          "weight": 1
+        }
+      ],
+      "hard_invalidation": [],
+      "validation_scope": "MARKET_ALIGNMENT",
+      "qualification": "MARKET_REACTION_PROXY",
+      "thresholds": {
+        "minimum_coverage": 70,
+        "developing": 50,
+        "validated": 80,
+        "contradicted": 70,
+        "hysteresis": 5
+      },
+      "minimum_observation_seconds": 300,
+      "minimum_persistence_seconds": 300,
+      "expires_at": "16:00:00",
+      "limitation": "Uncalibrated thresholds; live source freshness and runtime registry not independently verified."
+    },
+    {
+      "id": "S02",
+      "title": "Crypto-equity liquidation",
+      "direction": "BEARISH",
+      "priority": 2,
+      "description": "Crypto-equity liquidation; observable market alignment only, not evidence of external causation.",
+      "window": {
+        "starts_at": "09:30:00",
+        "ends_at": "16:00:00"
+      },
+      "support": [
+        {
+          "metric": "btc.return_30m_pct",
+          "operator": "lt",
+          "threshold": -1,
+          "weight": 1
+        },
+        {
+          "metric": "es.return_30m_pct",
+          "operator": "lt",
+          "threshold": -0.2,
+          "weight": 1
+        },
+        {
+          "metric": "nq.return_30m_pct",
+          "operator": "lt",
+          "threshold": -0.3,
+          "weight": 1
+        }
+      ],
+      "contradictions": [
+        {
+          "metric": "btc.return_15m_pct",
+          "operator": "gt",
+          "threshold": 0.7,
+          "weight": 1
+        }
+      ],
+      "optional_evidence": [
+        {
+          "metric": "gold.return_15m_pct",
+          "operator": "gt",
+          "threshold": 0.1,
+          "weight": 1
+        }
+      ],
+      "required_confirmation": [
+        {
+          "metric": "btc.return_15m_pct",
+          "operator": "lt",
+          "threshold": 0,
+          "weight": 1
+        },
+        {
+          "metric": "es.return_15m_pct",
+          "operator": "lt",
+          "threshold": 0,
+          "weight": 1
+        },
+        {
+          "metric": "nq.return_15m_pct",
+          "operator": "lt",
+          "threshold": 0,
+          "weight": 1
+        }
+      ],
+      "hard_invalidation": [],
+      "validation_scope": "MARKET_ALIGNMENT",
+      "qualification": "MARKET_REACTION_PROXY",
+      "thresholds": {
+        "minimum_coverage": 70,
+        "developing": 50,
+        "validated": 80,
+        "contradicted": 70,
+        "hysteresis": 5
+      },
+      "minimum_observation_seconds": 300,
+      "minimum_persistence_seconds": 300,
+      "expires_at": "16:00:00",
+      "limitation": "Uncalibrated thresholds; live source freshness and runtime registry not independently verified."
+    },
+    {
+      "id": "S03",
+      "title": "Equity-bond tightening",
+      "direction": "BEARISH",
+      "priority": 3,
+      "description": "Equity-bond tightening; observable market alignment only, not evidence of external causation.",
+      "window": {
+        "starts_at": "09:30:00",
+        "ends_at": "16:00:00"
+      },
+      "support": [
+        {
+          "metric": "es.return_30m_pct",
+          "operator": "lt",
+          "threshold": -0.2,
+          "weight": 1
+        },
+        {
+          "metric": "zf.return_30m_pct",
+          "operator": "lt",
+          "threshold": -0.04,
+          "weight": 1
+        },
+        {
+          "metric": "nq.return_30m_pct",
+          "operator": "lt",
+          "threshold": -0.3,
+          "weight": 1
+        }
+      ],
+      "contradictions": [
+        {
+          "metric": "zf.return_15m_pct",
+          "operator": "gt",
+          "threshold": 0.04,
+          "weight": 1
+        }
+      ],
+      "optional_evidence": [
+        {
+          "metric": "gold.return_15m_pct",
+          "operator": "lt",
+          "threshold": -0.1,
+          "weight": 1
+        }
+      ],
+      "required_confirmation": [
+        {
+          "metric": "es.return_15m_pct",
+          "operator": "lt",
+          "threshold": 0,
+          "weight": 1
+        },
+        {
+          "metric": "zf.return_15m_pct",
+          "operator": "lt",
+          "threshold": 0,
+          "weight": 1
+        }
+      ],
+      "hard_invalidation": [],
+      "validation_scope": "MARKET_ALIGNMENT",
+      "qualification": "MARKET_REACTION_PROXY",
+      "thresholds": {
+        "minimum_coverage": 70,
+        "developing": 50,
+        "validated": 80,
+        "contradicted": 70,
+        "hysteresis": 5
+      },
+      "minimum_observation_seconds": 300,
+      "minimum_persistence_seconds": 300,
+      "expires_at": "16:00:00",
+      "limitation": "Uncalibrated thresholds; live source freshness and runtime registry not independently verified."
+    },
+    {
+      "id": "S04",
+      "title": "Defensive rotation",
+      "direction": "BEARISH",
+      "priority": 4,
+      "description": "Defensive rotation; observable market alignment only, not evidence of external causation.",
+      "window": {
+        "starts_at": "09:30:00",
+        "ends_at": "16:00:00"
+      },
+      "support": [
+        {
+          "metric": "es.return_30m_pct",
+          "operator": "lt",
+          "threshold": -0.2,
+          "weight": 1
+        },
+        {
+          "metric": "nq.return_30m_pct",
+          "operator": "lt",
+          "threshold": -0.25,
+          "weight": 1
+        },
+        {
+          "metric": "zn.return_30m_pct",
+          "operator": "gt",
+          "threshold": 0.03,
+          "weight": 1
+        }
+      ],
+      "contradictions": [
+        {
+          "metric": "zn.return_15m_pct",
+          "operator": "lt",
+          "threshold": -0.03,
+          "weight": 1
+        }
+      ],
+      "optional_evidence": [
+        {
+          "metric": "gold.return_15m_pct",
+          "operator": "gt",
+          "threshold": 0.1,
+          "weight": 1
+        }
+      ],
+      "required_confirmation": [
+        {
+          "metric": "es.return_15m_pct",
+          "operator": "lt",
+          "threshold": 0,
+          "weight": 1
+        },
+        {
+          "metric": "zn.return_15m_pct",
+          "operator": "gt",
+          "threshold": 0,
+          "weight": 1
+        }
+      ],
+      "hard_invalidation": [],
+      "validation_scope": "MARKET_ALIGNMENT",
+      "qualification": "MARKET_REACTION_PROXY",
+      "thresholds": {
+        "minimum_coverage": 70,
+        "developing": 50,
+        "validated": 80,
+        "contradicted": 70,
+        "hysteresis": 5
+      },
+      "minimum_observation_seconds": 300,
+      "minimum_persistence_seconds": 300,
+      "expires_at": "16:00:00",
+      "limitation": "Uncalibrated thresholds; live source freshness and runtime registry not independently verified."
+    },
+    {
+      "id": "S05",
+      "title": "Technology and crypto rebound",
+      "direction": "BULLISH",
+      "priority": 5,
+      "description": "Technology and crypto rebound; observable market alignment only, not evidence of external causation.",
+      "window": {
+        "starts_at": "09:30:00",
+        "ends_at": "16:00:00"
+      },
+      "support": [
+        {
+          "metric": "es.return_30m_pct",
+          "operator": "gt",
+          "threshold": 0.2,
+          "weight": 1
+        },
+        {
+          "metric": "nq.return_30m_pct",
+          "operator": "gt",
+          "threshold": 0.35,
+          "weight": 1
+        },
+        {
+          "metric": "btc.return_30m_pct",
+          "operator": "gt",
+          "threshold": 0.8,
+          "weight": 1
+        }
+      ],
+      "contradictions": [
+        {
+          "metric": "nq.return_15m_pct",
+          "operator": "lt",
+          "threshold": -0.2,
+          "weight": 1
+        }
+      ],
+      "optional_evidence": [
+        {
+          "metric": "zn.return_15m_pct",
+          "operator": "gt",
+          "threshold": 0.02,
+          "weight": 1
+        }
+      ],
+      "required_confirmation": [
+        {
+          "metric": "es.return_15m_pct",
+          "operator": "gt",
+          "threshold": 0,
+          "weight": 1
+        },
+        {
+          "metric": "nq.return_15m_pct",
+          "operator": "gt",
+          "threshold": 0,
+          "weight": 1
+        },
+        {
+          "metric": "btc.return_15m_pct",
+          "operator": "gt",
+          "threshold": 0,
+          "weight": 1
+        }
+      ],
+      "hard_invalidation": [],
+      "validation_scope": "MARKET_ALIGNMENT",
+      "qualification": "MARKET_REACTION_PROXY",
+      "thresholds": {
+        "minimum_coverage": 70,
+        "developing": 50,
+        "validated": 80,
+        "contradicted": 70,
+        "hysteresis": 5
+      },
+      "minimum_observation_seconds": 300,
+      "minimum_persistence_seconds": 300,
+      "expires_at": "16:00:00",
+      "limitation": "Uncalibrated thresholds; live source freshness and runtime registry not independently verified."
+    },
+    {
+      "id": "S06",
+      "title": "Broad equity-bond relief",
+      "direction": "BULLISH",
+      "priority": 6,
+      "description": "Broad equity-bond relief; observable market alignment only, not evidence of external causation.",
+      "window": {
+        "starts_at": "09:30:00",
+        "ends_at": "16:00:00"
+      },
+      "support": [
+        {
+          "metric": "es.return_30m_pct",
+          "operator": "gt",
+          "threshold": 0.15,
+          "weight": 1
+        },
+        {
+          "metric": "nq.return_30m_pct",
+          "operator": "gt",
+          "threshold": 0.2,
+          "weight": 1
+        },
+        {
+          "metric": "zn.return_30m_pct",
+          "operator": "gt",
+          "threshold": 0.03,
+          "weight": 1
+        }
+      ],
+      "contradictions": [
+        {
+          "metric": "zn.return_15m_pct",
+          "operator": "lt",
+          "threshold": -0.04,
+          "weight": 1
+        }
+      ],
+      "optional_evidence": [
+        {
+          "metric": "gold.return_15m_pct",
+          "operator": "gt",
+          "threshold": 0.1,
+          "weight": 1
+        }
+      ],
+      "required_confirmation": [
+        {
+          "metric": "es.return_15m_pct",
+          "operator": "gt",
+          "threshold": 0,
+          "weight": 1
+        },
+        {
+          "metric": "zn.return_15m_pct",
+          "operator": "gt",
+          "threshold": 0,
+          "weight": 1
+        }
+      ],
+      "hard_invalidation": [],
+      "validation_scope": "MARKET_ALIGNMENT",
+      "qualification": "MARKET_REACTION_PROXY",
+      "thresholds": {
+        "minimum_coverage": 70,
+        "developing": 50,
+        "validated": 80,
+        "contradicted": 70,
+        "hysteresis": 5
+      },
+      "minimum_observation_seconds": 300,
+      "minimum_persistence_seconds": 300,
+      "expires_at": "16:00:00",
+      "limitation": "Uncalibrated thresholds; live source freshness and runtime registry not independently verified."
+    },
+    {
+      "id": "S07",
+      "title": "Oil inflation-risk alignment",
+      "direction": "BEARISH",
+      "priority": 7,
+      "description": "Oil inflation-risk alignment; observable market alignment only, not evidence of external causation.",
+      "window": {
+        "starts_at": "09:30:00",
+        "ends_at": "16:00:00"
+      },
+      "support": [
+        {
+          "metric": "wti.return_30m_pct",
+          "operator": "gt",
+          "threshold": 0.75,
+          "weight": 1
+        },
+        {
+          "metric": "es.return_30m_pct",
+          "operator": "lt",
+          "threshold": -0.15,
+          "weight": 1
+        },
+        {
+          "metric": "zf.return_30m_pct",
+          "operator": "lt",
+          "threshold": -0.03,
+          "weight": 1
+        }
+      ],
+      "contradictions": [
+        {
+          "metric": "wti.return_15m_pct",
+          "operator": "lt",
+          "threshold": -0.5,
+          "weight": 1
+        }
+      ],
+      "optional_evidence": [
+        {
+          "metric": "gold.return_15m_pct",
+          "operator": "gt",
+          "threshold": 0.1,
+          "weight": 1
+        }
+      ],
+      "required_confirmation": [
+        {
+          "metric": "es.return_15m_pct",
+          "operator": "lt",
+          "threshold": 0,
+          "weight": 1
+        },
+        {
+          "metric": "wti.return_15m_pct",
+          "operator": "gt",
+          "threshold": 0,
+          "weight": 1
+        }
+      ],
+      "hard_invalidation": [],
+      "validation_scope": "MARKET_ALIGNMENT",
+      "qualification": "MARKET_REACTION_PROXY",
+      "thresholds": {
+        "minimum_coverage": 70,
+        "developing": 50,
+        "validated": 80,
+        "contradicted": 70,
+        "hysteresis": 5
+      },
+      "minimum_observation_seconds": 300,
+      "minimum_persistence_seconds": 300,
+      "expires_at": "16:00:00",
+      "limitation": "Uncalibrated thresholds; live source freshness and runtime registry not independently verified."
+    },
+    {
+      "id": "S08",
+      "title": "Oil reversal relief",
+      "direction": "BULLISH",
+      "priority": 8,
+      "description": "Oil reversal relief; observable market alignment only, not evidence of external causation.",
+      "window": {
+        "starts_at": "09:30:00",
+        "ends_at": "16:00:00"
+      },
+      "support": [
+        {
+          "metric": "wti.return_30m_pct",
+          "operator": "lt",
+          "threshold": -0.6,
+          "weight": 1
+        },
+        {
+          "metric": "es.return_30m_pct",
+          "operator": "gt",
+          "threshold": 0.15,
+          "weight": 1
+        },
+        {
+          "metric": "zn.return_30m_pct",
+          "operator": "gt",
+          "threshold": 0.02,
+          "weight": 1
+        }
+      ],
+      "contradictions": [
+        {
+          "metric": "wti.return_15m_pct",
+          "operator": "gt",
+          "threshold": 0.5,
+          "weight": 1
+        }
+      ],
+      "optional_evidence": [
+        {
+          "metric": "nq.return_15m_pct",
+          "operator": "gt",
+          "threshold": 0.2,
+          "weight": 1
+        }
+      ],
+      "required_confirmation": [
+        {
+          "metric": "es.return_15m_pct",
+          "operator": "gt",
+          "threshold": 0,
+          "weight": 1
+        },
+        {
+          "metric": "wti.return_15m_pct",
+          "operator": "lt",
+          "threshold": 0,
+          "weight": 1
+        }
+      ],
+      "hard_invalidation": [],
+      "validation_scope": "MARKET_ALIGNMENT",
+      "qualification": "MARKET_REACTION_PROXY",
+      "thresholds": {
+        "minimum_coverage": 70,
+        "developing": 50,
+        "validated": 80,
+        "contradicted": 70,
+        "hysteresis": 5
+      },
+      "minimum_observation_seconds": 300,
+      "minimum_persistence_seconds": 300,
+      "expires_at": "16:00:00",
+      "limitation": "Uncalibrated thresholds; live source freshness and runtime registry not independently verified."
+    }
+  ]
+}
